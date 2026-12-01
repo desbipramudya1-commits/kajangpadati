@@ -1,0 +1,6 @@
+{
+  "name": "Surat Kakak Asuh Gugus 43 Kajang Padati",
+  "description": "Aesthetic digital scrapbook dan surat terima kasih untuk Kakak Asuh Gugus 43 Kajang Padati selama masa PKKBN.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
